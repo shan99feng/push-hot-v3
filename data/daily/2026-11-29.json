@@ -1,0 +1,274 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30T03:58:32.098525+00:00",
+  "total": 10,
+  "papers": [
+    {
+      "paper_id": "arxiv-2611.36094v1",
+      "source": "arxiv",
+      "title": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
+      "authors": [
+        "Thomas Merritt",
+        "Rasmus Dall",
+        "Felipe Espic",
+        "Vivian Hu",
+        "Felix Vaughan",
+        "Ger Carney",
+        "Marco Marchini",
+        "Erik Henriksson",
+        "Moritz Haller"
+      ],
+      "abstract": "Many modern state-of-the-art speech synthesis systems are based on two independently-trained components: 1) a neural codec, 2) an LLM-like model which predicts codec codes given the text to be generated. Whilst effective on lower fidelity speech, to achieve highly natural high fidelity speech we need to scale the approach to output high fidelity waveforms. The standard approach is to provide the target waveform at the input to the codec model during training, relying on the model to learn codes that reconstruct speech well and are predictable by downstream models. Instead, we propose a codec approach which trains on lower fidelity speech at the input and outputs high fidelity speech. This requires the model to implicitly learn the task of bandwidth extension (BWE). The proposed approach is demonstrated to outperform the standard approach for speech synthesis and achieves state-of-the-art BWE performance without requiring additional components.",
+      "published_date": "2026-11-26T13:38:50Z",
+      "url": "https://arxiv.org/abs/2611.36094v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36094v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "llm",
+      "tags": [
+        "eess.AS",
+        "cs.CL",
+        "cs.SD"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36091v1",
+      "source": "arxiv",
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "authors": [
+        "Tianyu Peng",
+        "Yingzhuo Deng",
+        "Jiajun Zhang"
+      ],
+      "abstract": "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models. However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student's online generation, leaving the student's on-policy acoustic errors such as flattened emotion, unstable speaking rate, and inappropriate loudness uncorrected. We propose TAPD, a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training. After each student rollout, TAPD evaluates the cumulative speech prefix at each audio-chunk boundary and assigns the tail-region teacher-forcing NLL associated with the newly appended chunk as localized feedback. This feedback is mapped to the student's audio-token policy without requiring shared tokenization, output space, or teacher logits, enabling heterogeneous acoustic distillation. Experiments on multiple paralinguistic dimensions with two TTS teachers show that TAPD consistently achieves the best student-side average instruction-following rate. It outperforms matched TTS-synthetic SFT by 5.53 and 5.06 percentage points under the two teacher settings, respectively. Score validation and ablation studies further confirm the effectiveness of TTS-derived acoustic feedback, chunk-level credit assignment, and selective distillation.",
+      "published_date": "2026-11-26T13:38:23Z",
+      "url": "https://arxiv.org/abs/2611.36091v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36091v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "llm",
+      "tags": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36090v1",
+      "source": "arxiv",
+      "title": "Latent Class Concept Bottleneck Models",
+      "authors": [
+        "Seokhun Park"
+      ],
+      "abstract": "Concept bottleneck models (CBMs) are interpretable image models that predict a target through a layer of human-understandable concepts. Because the prediction depends on the input only through these concepts, a user can correct mispredicted concepts at test time and thereby change the prediction. Standard CBMs, however, treat concepts as independent, so a correction never propagates to other concepts. Recently, Stochastic CBMs (SCBMs) have modeled concept dependencies with a Gaussian on the concept logits, but their interventions rely on a heuristic rather than exact conditioning. We propose Latent Class CBMs (LC-CBMs), which model the concepts as an input-dependent mixture of product-Bernoulli distributions. This gives an exact likelihood and exact Bayesian interventions. Across synthetic data, CUB, CIFAR-10 and CIFAR-100, LC-CBM matches or outperforms the baselines in target and concept accuracy, and achieves the most effective interventions on all four datasets. We further show that the latent-class structure is not specific to CBMs: added to concept embedding models, it also improves their interventions.",
+      "published_date": "2026-11-26T13:37:23Z",
+      "url": "https://arxiv.org/abs/2611.36090v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36090v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "llm",
+      "tags": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36088v1",
+      "source": "arxiv",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "authors": [
+        "Jiaming Wang",
+        "Yufei Chen",
+        "Jiangtao Wu",
+        "Zhiqi Bai",
+        "Ziming Pan",
+        "Yanghai Wang",
+        "Fangqi Zhu",
+        "Chengting Yu",
+        "Liangyu Yuan",
+        "Qinghe Wang",
+        "Jiaxin Xie",
+        "Wenbo Su",
+        "Zhaoxiang Zhang",
+        "Jiaheng Liu"
+      ],
+      "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
+      "published_date": "2026-11-26T13:36:38Z",
+      "url": "https://arxiv.org/abs/2611.36088v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36088v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36084v1",
+      "source": "arxiv",
+      "title": "QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers",
+      "authors": [
+        "Junzhao Huang",
+        "Tai Yu",
+        "Yiming Zhou",
+        "Zhenhua Xu",
+        "Yunyang Lu",
+        "Zhouzhuo Guo",
+        "Changchun Zhou"
+      ],
+      "abstract": "Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity with 4-bit speed, yet existing methods hold two separate models in memory, shift 4-bit weights negative via naive bit-slicing, leave token-shared activation shifts uncentered, or use rigid one-way schedules. We present QuoRem, a single-parent framework that runs W8A8 and adapter-free W4A4 from one checkpoint at 1.00 byte per weight (B/w). Offline, an offset quotient-remainder decomposition splits each 8-bit weight losslessly into a nearly unbiased 4-bit quotient plane ($\\mathbf{Q}$) and a 4-bit remainder plane ($\\mathbf{R}$). Online, 4-bit steps subtract the shared token mean before quantization and restore it via one vector-matrix product across $(\\mathbf{Q}, \\mathbf{R})$ without low-rank branches. Along the trajectory, a one-pass Waterline profiler models early layout drift and late detail loss to unify one-switch and multi-phase schedules, while PlaneFold folds weight planes in place only at switches with negligible overhead. Across four DiT backbones, QuoRem halves the GPU memory of dual-checkpoint baselines, reaches up to $2.18\\times$ speedup over BF16 with half the steps in 4-bit, and sets the best Pareto frontier of speed and fidelity.",
+      "published_date": "2026-11-26T13:32:15Z",
+      "url": "https://arxiv.org/abs/2611.36084v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36084v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36079v1",
+      "source": "arxiv",
+      "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
+      "authors": [
+        "Chibueze Peace Obioma",
+        "Youcheng Sun",
+        "Edoardo Manino",
+        "Mustafa A. Mustafa"
+      ],
+      "abstract": "Training-data backdoors make multivariate time-series forecasters produce attacker-chosen futures whenever the input contains a trigger, while preserving ordinary forecasting accuracy. Existing defences assume clean reference data, class labels, attack knowledge, or a trained model, none of which a forecasting-data trainer may have. We observe that the attacker must supply training supervision from which the victim can learn the trigger-dependent forecast. In the published attacks we study, this supervision leaves target-side evidence that exceeds phase-matched natural dynamics, and it continues to do so when an adaptive attacker diversifies individual target shapes. \\textsc{SafeTime} tests candidate target intervals against same-phase natural references and relabels the targets of suspicious channels before victim training. It requires no clean data, reference model, trigger or target specification, poisoning labels, or attacked-channel list. Experiments across five datasets, six forecasting architectures, and four published attacks show that \\textsc{SafeTime} reduces implanted effects (attack success with the trigger minus without it) of up to 0.998 to at most 0.096, while lowering clean forecasting error in most configurations. Under a budgeted adaptive white-box search, full multichannel fixed-goal and outcome-goal poisons retain implanted effects of 0.73 to 0.95 before defence, but only 0.003 to 0.015 after relabelling and retraining.",
+      "published_date": "2026-11-26T13:27:44Z",
+      "url": "https://arxiv.org/abs/2611.36079v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36079v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "llm",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36077v1",
+      "source": "arxiv",
+      "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+      "authors": [
+        "Dingyu Zhang",
+        "Jiaxin Qi",
+        "Yan Cui",
+        "Jinli Ou",
+        "Yuhua Zheng",
+        "Jianqiang Huang"
+      ],
+      "abstract": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge this gap, we formalize a novel and practical ICL setting termed Hybrid-Context ICL (HC-ICL), which constructs a heterogeneous support set by integrating data from two realistic but suboptimal scenarios: (1) labeled out-of-distribution support sets, which suffer from severe domain shifts, and (2) unlabeled in-distribution support sets, which contain test samples without ground-truth annotations. Under this paradigm, we investigate whether and how effectively combining these sources can overcome the limitations of relying on either source alone. Crucially, our analysis reveals fundamental alignments and contrasts between HC-ICL and traditional ICL mechanisms. Building upon these insights, we propose Progressive Arbitration of Contextual Evidence (PACE), a novel framework explicitly designed to guide robust hybrid-context reasoning. Extensive experiments demonstrate that our method establishes a strong baseline for this challenging setting, paving the way for practical multimodal ICL in the wild.",
+      "published_date": "2026-11-26T13:23:53Z",
+      "url": "https://arxiv.org/abs/2611.36077v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36077v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "llm",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36076v1",
+      "source": "arxiv",
+      "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
+      "authors": [
+        "Felix Saretzky",
+        "Andreas Pauly",
+        "Thomas Engel",
+        "Jakob Rehof"
+      ],
+      "abstract": "Maintaining manufacturing machines is costly and hard to schedule: operators must reserve a maintenance window, procure replacement parts, and decide which machine to service first. Data-driven remaining-useful-life (RUL) estimation predicts when a machine will fail and enables planning ahead, yet it requires run-to-failure histories that production assets rarely provide. Preventive maintenance truncates degradation before failure, and industrial fleets are small, so labeled degradation data remain scarce at any single site. Recent studies therefore repurpose time-series foundation models for prognostics, while pretraining on degradation processes remains largely unexplored. This paper presents RULix, a prognostic foundation model pretrained exclusively on synthetic run-to-failure data. A synthetic prior generates sensor data from degradation processes based on stochastic differential equations (SDEs) and observed through structural causal graphs unrolled over time. An extended long short-term memory (xLSTM) encoder embeds sliding sensor windows in a latent space that represents machine dynamics, from which we predict the machine's health state, degradation dynamics, and RUL. The pretrained model is evaluated without fine-tuning on nine run-to-failure benchmarks, including the C-MAPSS turbofan benchmarks, and outperforms trained models when only two to four run-to-failure units are available. The approach is a step toward prognostic foundation models for assets with few recorded failure histories.",
+      "published_date": "2026-11-26T13:23:42Z",
+      "url": "https://arxiv.org/abs/2611.36076v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36076v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "llm",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36075v1",
+      "source": "arxiv",
+      "title": "Underdraw: Curve-Space Completion for Amodal Image Vectorization",
+      "authors": [
+        "Mengnan Jiang",
+        "Eva Heckert",
+        "Michele Franco Adesso",
+        "Antonio Haas",
+        "Grace Li Zhang"
+      ],
+      "abstract": "Image vectorization converts raster images into editable vector graphics, yet conventional methods often reproduce only what is visible: shapes cut by a foreground layer stay cut, and the cut shows as soon as that layer is moved. Some recent approaches recover the hidden content by completing it in pixel space and converting the result back to vectors. We instead complete the occluded shapes in curve space. A large-scale census of published SVGs, whose layers retain what designers drew beneath foreground elements, shows that contour truncation and fragment separation dominate real occlusions, that the geometric heuristics we tested recover only a limited share of the hidden shapes, and that a sizable share of occlusion boundaries hide nothing, so forced completion does harm. We therefore build Underdraw around a small language model over SVG commands: conditioned on the visible curves, it predicts the curve segments that span each gap, or returns KEEP to leave the base reconstruction unchanged. To give the model geometric context of the kind it was trained on, a full-image anchor map, predicted in a single forward pass and supervised by designer-placed anchors and the junctions of the planarized visible geometry, provides global anchor cues; a layered fitter combines these cues with visible contours and estimated layer order to recover compact visible paths and the gap endpoints for completion; and constrained assembly integrates the predicted curves into the layered SVG. Generative inference is thus confined to the missing vector geometry, with no pixel-space synthesis and no subsequent raster-to-vector conversion. Experiments show that Underdraw recovers occluded shapes that visible-only vectorization leaves truncated while preserving the fidelity of the visible reconstruction, all within a lightweight raster-to-vector pipeline.",
+      "published_date": "2026-11-26T13:22:51Z",
+      "url": "https://arxiv.org/abs/2611.36075v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36075v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "cv",
+      "tags": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "arxiv-2611.36074v1",
+      "source": "arxiv",
+      "title": "SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning",
+      "authors": [
+        "Huaijie Wang",
+        "De Cheng",
+        "Jie Li",
+        "Nannan Wang",
+        "Xinbo Gao"
+      ],
+      "abstract": "Real-world vision--language applications require multimodal large language models to continually adapt to new domains and instruction requirements. Multimodal continual instruction tuning must preserve both visual understanding and adherence to earlier instruction-defined task goals and response requirements. Expert-based adaptation can mitigate inter-task interference by retaining task-specific capabilities in separate modules. Instructions provide a natural cue for selecting these modules. However, we observe that most tasks have distinct instruction semantics, whereas some exhibit substantial overlap, making instruction-based selection between task-specific experts ambiguous. The challenge is therefore to organize experts according to instruction semantics while preserving earlier functions when experts are reused for new tasks. To address this challenge, we propose Semantic Expert Allocation with Retention-guided Synthesis (SEARS), which combines instruction-guided expert allocation with post-training adaptive synthesis. It retains task-specific instruction prototypes while selectively allocating or reusing projector-- Low-Rank Adaptation (LoRA) experts, termed logical roots, based on instruction similarity. For reused roots, Adaptive Retention Synthesis (ARS) combines historical and newly adapted effective LoRA weights, incorporating new-task adaptation while limiting interference with previously learned capabilities. Relative weight amplitudes determine the initial update proportion for each weight, and change confidence adjusts the retained fraction based on the strength of the change relative to an empirical module-wise scale. Truncated SVD restores the prescribed rank, and ARS adds no learnable parameters or stored importance statistics.",
+      "published_date": "2026-11-26T13:22:29Z",
+      "url": "https://arxiv.org/abs/2611.36074v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36074v1",
+      "code_url": null,
+      "hf_url": null,
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 0,
+      "hot_score": 0,
+      "structured_summary": null
+    }
+  ]
+}

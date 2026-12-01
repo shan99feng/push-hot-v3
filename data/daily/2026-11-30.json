@@ -1,0 +1,332 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-12-01T11:30:49.679399+00:00",
+  "total": 10,
+  "papers": [
+    {
+      "paper_id": "hf-paper-2611.35081",
+      "source": "huggingface",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "authors": [
+        "Mingxiao Li",
+        "Zhijian Shu",
+        "Wei Yin",
+        "Jiawei Xu",
+        "Mingkai Jia",
+        "Alan Liang",
+        "Zhizhou Zhong",
+        "Shiyao Li",
+        "Dongyue Lu",
+        "Liang Yue",
+        "Zeyuan Xu",
+        "Kaicheng Zhang",
+        "Xiao-Xiao Long",
+        "Lingdong Kong",
+        "Qian Zhang"
+      ],
+      "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km.",
+      "published_date": "2026-11-25T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.35081",
+      "pdf_url": "https://arxiv.org/pdf/2611.35081",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.35081",
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 112,
+      "hot_score": 1120,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.24578",
+      "source": "huggingface",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "authors": [
+        "Mingda Zhang",
+        "Yuanhao Dong",
+        "Qiang Huang",
+        "Rui Qian",
+        "Yanjin Li",
+        "Zhenyu Liu",
+        "Xiao Huang",
+        "Zihao Yang",
+        "Jian Wang",
+        "Pinjia He",
+        "Xiaoying Tang"
+      ],
+      "abstract": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
+      "published_date": "2026-11-18T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.24578",
+      "pdf_url": "https://arxiv.org/pdf/2611.24578",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.24578",
+      "category": "llm",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "upvotes": 91,
+      "hot_score": 910,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.36088",
+      "source": "huggingface",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "authors": [
+        "Jiaming Wang",
+        "Yufei Chen",
+        "Jiangtao Wu",
+        "Zhiqi Bai",
+        "Ziming Pan",
+        "Yanghai Wang",
+        "Fangqi Zhu",
+        "Chengting Yu",
+        "Liangyu Yuan",
+        "Qinghe Wang",
+        "Jiaxin Xie",
+        "Wenbo Su",
+        "Zhaoxiang Zhang",
+        "Jiaheng Liu"
+      ],
+      "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
+      "published_date": "2026-11-26T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.36088",
+      "pdf_url": "https://arxiv.org/pdf/2611.36088",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.36088",
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 61,
+      "hot_score": 610,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.37375",
+      "source": "huggingface",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "authors": [
+        "1 Team",
+        "Junhao Shen",
+        "Mingqi Gao",
+        "Zishan Xu",
+        "Enjun Du",
+        "Zirong Chen",
+        "Xinye Li",
+        "Jinyang Huang",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Hong Cheng"
+      ],
+      "abstract": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency. Extensive experiments show strong results at both scales. Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points. Further analyses confirm sub-second latency, superior calibration, order invariance, action-set scaling, and inference speedup.",
+      "published_date": "2026-11-27T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.37375",
+      "pdf_url": "https://arxiv.org/pdf/2611.37375",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.37375",
+      "category": "llm",
+      "tags": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "upvotes": 50,
+      "hot_score": 500,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.32172",
+      "source": "huggingface",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "authors": [
+        "Ming Ma",
+        "Wenhao Hu",
+        "Qichao Wang",
+        "Yuhao Wang",
+        "Junpeng Zhao",
+        "Qiyi Wang",
+        "Fangrui Zhang",
+        "Zhiqian Lai",
+        "Shanxin Guan",
+        "Haoyi Pei",
+        "Hongan Chen",
+        "Rui Gong"
+      ],
+      "abstract": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.",
+      "published_date": "2026-11-24T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.32172",
+      "pdf_url": "https://arxiv.org/pdf/2611.32172",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.32172",
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 50,
+      "hot_score": 500,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.34703",
+      "source": "huggingface",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "authors": [
+        "Jiacheng Zhang",
+        "Qixing Zhou",
+        "Haiyang Wang",
+        "Qipeng Gu",
+        "Shuzhe Wu",
+        "Feiyang Pan",
+        "Lue Fan",
+        "Dandan Tu",
+        "Zhaoxiang Zhang"
+      ],
+      "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
+      "published_date": "2026-11-26T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.34703",
+      "pdf_url": "https://arxiv.org/pdf/2611.34703",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.34703",
+      "category": "llm",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "upvotes": 41,
+      "hot_score": 410,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.34646",
+      "source": "huggingface",
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "authors": [
+        "Zeqi Zhou",
+        "Minghao Liu",
+        "Jiarui Liu",
+        "Qingcheng Zeng",
+        "Rui Yang",
+        "Tianyu Liu",
+        "Zetao Yang",
+        "Wenqiang Zu",
+        "Enduo Zhao",
+        "Heng-Jui Chang",
+        "Lun-Hsin Kuo",
+        "Meng-Fu Chen",
+        "Haokai Zhao",
+        "Weijia Zhang",
+        "Jen-Tse Huang",
+        "Stephen Huang",
+        "Eli Cheung",
+        "Zhijing Jin",
+        "Mona Diab",
+        "Weihao Xuan"
+      ],
+      "abstract": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100 open-ended research problems spanning five broad scientific areas and 23 domains. To ensure high quality, every problem is drawn from active research in its field and individually reviewed by domain experts. Each problem is posed as a task of iterative improvement: an agent has up to 12 hours to improve a working starter solution, and REE scores the result on a common scale against an established expert solution evaluated under comparable conditions. By this measure, two of the four frontier agents we evaluate, Claude Opus 5.5 and GPT-6.1 Sol, outperform the expert solutions on 86% and 81% of problems, across all five scientific areas. Their runs also show how they do so: both agents surpass the expert solutions within the first two hours on average, and their best solutions mostly tailor or combine established methods of the field. REE thus provides a unified framework for evaluating autonomous scientific research, capturing both improvements over established methods and the research processes behind them.",
+      "published_date": "2026-11-25T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.34646",
+      "pdf_url": "https://arxiv.org/pdf/2611.34646",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.34646",
+      "category": "llm",
+      "tags": [
+        "cs.AI"
+      ],
+      "upvotes": 35,
+      "hot_score": 350,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.36826",
+      "source": "huggingface",
+      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "authors": [
+        "Shaoping Huang",
+        "Chenhui Hu",
+        "Zhuoran Jin",
+        "Jiachun Li",
+        "Chenhao Yuan",
+        "Tianyi Men",
+        "Shizhu He",
+        "Jun Zhao"
+      ],
+      "abstract": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Across three complete development sets and three seeds, adding gold evidence does not reliably improve OPD; on HotpotQA, it reduces F1 by 2.05 under otherwise matched conditions. We explain this reversal through reachability, projection, and compatibility. The more informed teacher selects correct responses more often yet can assign incompatible credit to their answer tokens. Matching the answer sequence scored by OPD and supervised fine-tuning contracts 93.8--99.3% of their layer-wise gradient-coherence gap across four datasets. Matched interventions show that reward rescaling alone is insufficient. Answer-space projection and answer-aware selection help only when they target the active bottleneck. Overall, the supervised sequence links teacher knowledge to student learning and determines whether privilege yields useful OPD updates.",
+      "published_date": "2026-11-27T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.36826",
+      "pdf_url": "https://arxiv.org/pdf/2611.36826",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.36826",
+      "category": "llm",
+      "tags": [
+        "cs.CL"
+      ],
+      "upvotes": 31,
+      "hot_score": 310,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.34043",
+      "source": "huggingface",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "authors": [
+        "Kwunhang Wong",
+        "Yang Bai",
+        "Qingyang Bao",
+        "Liudi Yang",
+        "Chenzhi Liu",
+        "Jiehong Lin",
+        "Wei Huang",
+        "Lin Li",
+        "Ziyuan Liu",
+        "Yujie Yang",
+        "Gitta Kutyniok",
+        "Zhongrui Wang",
+        "Xiaojuan Qi"
+      ],
+      "abstract": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors disagreement among actions sampled by a diffusion policy. When disagreement crosses a threshold, a frozen GPT controller uses retrieved experience to continue the episode. During sleep, Conflict-Aware Experience Reweighting (CAER) compares visually matched successful trajectories and downweights conflicting action windows with more steps remaining to success. The policy imitates the reweighted successes and learns from both successes and failures through offline advantage-guided RL before collecting the next round. After final online PPO refinement, the autonomous policy succeeded in 100% evaluations on each of six LIBERO tasks and 100% trials on each of two real-robot tasks.",
+      "published_date": "2026-11-25T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.34043",
+      "pdf_url": "https://arxiv.org/pdf/2611.34043",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.34043",
+      "category": "rl",
+      "tags": [
+        "cs.RO"
+      ],
+      "upvotes": 30,
+      "hot_score": 300,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2611.36564",
+      "source": "huggingface",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "authors": [
+        "Weichen Fan",
+        "Kairui Hu",
+        "Haiwen Diao",
+        "Siyuan Hu",
+        "Ziyi Wang",
+        "Ziqi Huang",
+        "Ziwei Liu"
+      ],
+      "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro.",
+      "published_date": "2026-11-26T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.36564",
+      "pdf_url": "https://arxiv.org/pdf/2611.36564",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2611.36564",
+      "category": "cv",
+      "tags": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "upvotes": 28,
+      "hot_score": 280,
+      "structured_summary": null
+    }
+  ]
+}

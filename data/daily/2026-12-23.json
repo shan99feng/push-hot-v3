@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-24T03:01:19.508115+00:00",
+  "total": 10,
+  "papers": [
+    {
+      "paper_id": "hf-paper-2612.36899",
+      "source": "huggingface",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "authors": [
+        "DreamX Team",
+        "Yong Wang",
+        "Xiangxiang Chu",
+        "Ziyu Ma",
+        "Bin He",
+        "Xuecai Hu",
+        "Renda Li",
+        "Yiming Hu",
+        "Hailang Huang",
+        "Fei Wei",
+        "Guangchao Guo",
+        "Zhihao Chen",
+        "Yongjia Yu",
+        "Tongwen Huang"
+      ],
+      "abstract": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
+      "published_date": "2026-12-22T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36899",
+      "pdf_url": "https://arxiv.org/pdf/2612.36899",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.36899",
+      "category": "llm",
+      "tags": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "upvotes": 97,
+      "hot_score": 970,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.35593",
+      "source": "huggingface",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "authors": [
+        "Chang Nie",
+        "Xiaoyu Liu",
+        "Yuhao Ji",
+        "Shaoqi Dong",
+        "Yuxuan Du",
+        "Chaoyou Fu"
+      ],
+      "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "published_date": "2026-12-21T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "pdf_url": "https://arxiv.org/pdf/2612.35593",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.35593",
+      "category": "llm",
+      "tags": [
+        "cs.CL"
+      ],
+      "upvotes": 87,
+      "hot_score": 870,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.35514",
+      "source": "huggingface",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "authors": [
+        "Runpei Dong",
+        "Xialin He",
+        "Saurabh Gupta",
+        "C. Karen Liu"
+      ],
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "published_date": "2026-12-21T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35514",
+      "pdf_url": "https://arxiv.org/pdf/2612.35514",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.35514",
+      "category": "rl",
+      "tags": [
+        "cs.RO"
+      ],
+      "upvotes": 78,
+      "hot_score": 780,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.30173",
+      "source": "huggingface",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "authors": [
+        "Wei Wang",
+        "Xinchen Yu",
+        "Junchen Zhu",
+        "Chunze Lin",
+        "Qing Luan",
+        "Li Yi"
+      ],
+      "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.",
+      "published_date": "2026-12-18T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30173",
+      "pdf_url": "https://arxiv.org/pdf/2612.30173",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.30173",
+      "category": "rl",
+      "tags": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "upvotes": 56,
+      "hot_score": 560,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.37744",
+      "source": "huggingface",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "authors": [
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou",
+        "Tao Chen"
+      ],
+      "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+      "published_date": "2026-12-22T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.37744",
+      "pdf_url": "https://arxiv.org/pdf/2612.37744",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.37744",
+      "category": "llm",
+      "tags": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "upvotes": 38,
+      "hot_score": 380,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.36998",
+      "source": "huggingface",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "authors": [
+        "Shiyu Ni",
+        "Minghao Tang",
+        "Sunhao Dai",
+        "Jiafeng Guo",
+        "Keping Bi"
+      ],
+      "abstract": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such computation affects self-assessment remains largely unexplored. We systematically investigate self-assessment in looped LLMs and compare the effects of increasing recurrent depth and explicit reasoning effort. Our experiments across six knowledge-intensive and reasoning-intensive benchmarks reveal four main findings. (1) The looped LLM still remains overconfident, typically more so after answering. (2) More recurrent computation improves accuracy and reduces confidence primarily in incorrect responses. This generally improves confidence calibration and discrimination. (3) In contrast, extending explicit reasoning can raise confidence in both correct and incorrect responses, limiting its benefits for self-assessment. (4) Allocating extra compute to recurrence is generally more cost-effective than extending explicit reasoning.",
+      "published_date": "2026-12-22T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36998",
+      "pdf_url": "https://arxiv.org/pdf/2612.36998",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.36998",
+      "category": "llm",
+      "tags": [
+        "cs.CL"
+      ],
+      "upvotes": 36,
+      "hot_score": 360,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.35410",
+      "source": "huggingface",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "authors": [
+        "Xintian Li",
+        "Zhishuai Zhang",
+        "Lu Jie"
+      ],
+      "abstract": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts. BeyondDRC scores verified layouts with Stress-Win%, a strict Pareto win rate built on five representative, deterministic first-order physical stress tests: via redundancy, electromigration, resistive substrate coupling, process gradient, and well proximity effect. Across 270 runs of nine LLM agents, frontier models pass basic verification on 86.7%--100% of circuits, whereas all six non-frontier models fail every large circuit (>60 devices). Under held-out stress evaluation, however, 94.5% of passing agent layouts fall behind human experts on at least one stress test. Omission of via redundancy is near-universal, and even beyond vias, 45.9% still trail on at least one of the other four physical stress tests. Overall, human experts lead the strongest agent by a significant 15.0 percentage points on Stress-Win%. Finally, we evaluate test-time interventions to close this gap. Visual feedback alone fails to reduce stress-test losses, while in-loop stress diagnostics face high solver runtimes and tend toward reactive local patches. By contrast, concise layout guidelines sharply cut these losses at zero stress-solver cost.",
+      "published_date": "2026-12-21T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35410",
+      "pdf_url": "https://arxiv.org/pdf/2612.35410",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.35410",
+      "category": "llm",
+      "tags": [
+        "cs.AI"
+      ],
+      "upvotes": 35,
+      "hot_score": 350,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.37602",
+      "source": "huggingface",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+      "published_date": "2026-12-22T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.37602",
+      "pdf_url": "https://arxiv.org/pdf/2612.37602",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.37602",
+      "category": "llm",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "upvotes": 29,
+      "hot_score": 290,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.36271",
+      "source": "huggingface",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "authors": [
+        "MinKyu Lee",
+        "Eunseo Koh",
+        "Kangmin Seo",
+        "Hyun-Cheol Kim",
+        "Hyon-Gon Choo",
+        "Jae-Pil Heo"
+      ],
+      "abstract": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is already available: a kernel directly built from the HR-LR feature affinity. We refer to this as the oracle kernel and show that, oracle kernels already outperform recent state-of-the-art learned feature upsamplers, even without any training. Inspired by this, we propose Reconstruction without Reconstruction loss (RwR), which directly supervises the predicted kernel with oracle kernels. As a result, RwR learns kernels that transfers across VFMs, significantly outperforming prior universal upsamplers; and also favor semantically coherent regions rather than low-level shortcuts.",
+      "published_date": "2026-12-22T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36271",
+      "pdf_url": "https://arxiv.org/pdf/2612.36271",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.36271",
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 27,
+      "hot_score": 270,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.31345",
+      "source": "huggingface",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF^2T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF^2T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50times faster than prior methods with extensive reasoning.",
+      "published_date": "2026-12-18T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "pdf_url": "https://arxiv.org/pdf/2612.31345",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.31345",
+      "category": "llm",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "upvotes": 21,
+      "hot_score": 210,
+      "structured_summary": null
+    }
+  ]
+}

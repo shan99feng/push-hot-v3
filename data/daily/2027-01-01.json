@@ -1,0 +1,299 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T03:06:19.579199+00:00",
+  "total": 10,
+  "papers": [
+    {
+      "paper_id": "hf-paper-2612.39189",
+      "source": "huggingface",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "authors": [
+        "Zihao Li",
+        "Sirui Chen",
+        "Xuying Ning",
+        "Tianxin Wei",
+        "Xiyuan Yang",
+        "Jingrui He"
+      ],
+      "abstract": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.",
+      "published_date": "2026-12-23T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.39189",
+      "pdf_url": "https://arxiv.org/pdf/2612.39189",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.39189",
+      "category": "llm",
+      "tags": [
+        "cs.AI"
+      ],
+      "upvotes": 38,
+      "hot_score": 380,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.51192",
+      "source": "huggingface",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors": [
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong",
+        "Xialin He",
+        "Edison Zhu",
+        "Yuchen Zhou",
+        "Saurabh Gupta",
+        "C. Karen Liu",
+        "Dhruv Shah",
+        "Huan Zhang",
+        "Jiayuan Mao"
+      ],
+      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "published_date": "2026-12-31T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.51192",
+      "pdf_url": "https://arxiv.org/pdf/2612.51192",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.51192",
+      "category": "rl",
+      "tags": [
+        "cs.RO"
+      ],
+      "upvotes": 36,
+      "hot_score": 360,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.49973",
+      "source": "huggingface",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "authors": [
+        "Cai Xu",
+        "Zheyuan Yang",
+        "Yilun Zhao"
+      ],
+      "abstract": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.",
+      "published_date": "2026-12-31T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49973",
+      "pdf_url": "https://arxiv.org/pdf/2612.49973",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.49973",
+      "category": "llm",
+      "tags": [
+        "cs.CL"
+      ],
+      "upvotes": 27,
+      "hot_score": 270,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.44359",
+      "source": "huggingface",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "authors": [
+        "Xuanwang Zhang",
+        "Yuteng Han",
+        "Xinyu Liu",
+        "Junze Zhu",
+        "Kaiyuan Peng",
+        "Yumeng Zhang",
+        "Kunze Meng",
+        "Yanquan Chen",
+        "Mingyu Pei",
+        "Zheng Ma",
+        "Lewei Lu",
+        "Zhen Wu",
+        "Xinyu Dai"
+      ],
+      "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.",
+      "published_date": "2026-12-29T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.44359",
+      "pdf_url": "https://arxiv.org/pdf/2612.44359",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.44359",
+      "category": "llm",
+      "tags": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "upvotes": 21,
+      "hot_score": 210,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.47935",
+      "source": "huggingface",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "authors": [
+        "Weifeng Lin",
+        "Xuecheng Wu",
+        "Ruiqi Yan",
+        "Chaojun Ni",
+        "Haotian Hou",
+        "Ganlong Zhao",
+        "Yuning Zhang",
+        "Yufei Liu",
+        "Hao Li",
+        "Huangxuan Lin",
+        "Xuanyao Tian",
+        "Yitao Huang",
+        "Siyuan Huang",
+        "Jianbo Liu",
+        "Xiaogang Wang",
+        "Hongsheng Li"
+      ],
+      "abstract": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.",
+      "published_date": "2026-12-30T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47935",
+      "pdf_url": "https://arxiv.org/pdf/2612.47935",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.47935",
+      "category": "cv",
+      "tags": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "upvotes": 13,
+      "hot_score": 130,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.49296",
+      "source": "huggingface",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "authors": [
+        "Zanwei Zhou",
+        "Yizhen Zhang",
+        "Xijun Wang",
+        "Xiaobo Shu",
+        "Ziheng Chen",
+        "Yuchi Xu",
+        "Wenbo Su",
+        "Wei Shen",
+        "Bo Zheng"
+      ],
+      "abstract": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues,  resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forcing, Causal Forcing, and LongLive,  consistently improves visual quality, motion dynamics, and temporal stability at 60- and 240-second horizons, while reducing per-chunk inference latency by 11.1\\%.",
+      "published_date": "2026-12-30T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49296",
+      "pdf_url": "https://arxiv.org/pdf/2612.49296",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.49296",
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 9,
+      "hot_score": 90,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.48314",
+      "source": "huggingface",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "authors": [
+        "Yanlin Li",
+        "Hongzhan Lin",
+        "Meng Luo",
+        "Mong-Li Lee",
+        "Wynne Hsu"
+      ],
+      "abstract": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+      "published_date": "2026-12-30T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.48314",
+      "pdf_url": "https://arxiv.org/pdf/2612.48314",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.48314",
+      "category": "llm",
+      "tags": [
+        "cs.CV",
+        "cs.CL",
+        "cs.MM"
+      ],
+      "upvotes": 9,
+      "hot_score": 90,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.51119",
+      "source": "huggingface",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan",
+        "ZY Cui",
+        "Jingkang Yang",
+        "Shiqi Yang",
+        "Liang Wang",
+        "Chenyang Si"
+      ],
+      "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "published_date": "2026-12-31T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "pdf_url": "https://arxiv.org/pdf/2612.51119",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.51119",
+      "category": "rl",
+      "tags": [
+        "cs.RO"
+      ],
+      "upvotes": 6,
+      "hot_score": 60,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.48539",
+      "source": "huggingface",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "authors": [
+        "Yingbo Xiao",
+        "Zhenyu Li",
+        "Bin Hu",
+        "Liujia Ma",
+        "Zhengwentai Sun",
+        "Mutian Xu",
+        "Yuantao Chen",
+        "Jiahao Chang",
+        "Xiaoguang Han"
+      ],
+      "abstract": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, we construct ReconSceneNet, which pairs real RGB-D observations with complete meshes and geometrically verified poses for 61,062 object instances from over 1,000 indoor scenes. We use it to fine-tune the pose branch of ReconViaGen-Occ, an object model that generates posed meshes from RGB-D views and achieves state-of-the-art surface accuracy on SCANnotate++ and ADT Static. Geometric alignment then refines the mesh poses against the input views, and a coding agent builds the rest of the scene around the aligned meshes with per-object error feedback. On ScanNet++ rooms, ReconViaGen-Agent improves the rendering quality and depth accuracy of both DeepSeek-V4.1-Flash and Mistral 5 Flash.",
+      "published_date": "2026-12-30T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.48539",
+      "pdf_url": "https://arxiv.org/pdf/2612.48539",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.48539",
+      "category": "cv",
+      "tags": [
+        "cs.CV"
+      ],
+      "upvotes": 5,
+      "hot_score": 50,
+      "structured_summary": null
+    },
+    {
+      "paper_id": "hf-paper-2612.47860",
+      "source": "huggingface",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "authors": [
+        "Yan Jiang",
+        "Yanran Tang",
+        "Ruihong Qiu",
+        "Zi Huang"
+      ],
+      "abstract": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address this, we propose HiBlock, a Hierarchical Block-size policy learning framework via Group Relative Policy Optimization (GRPO). HiBlock comprises a high-level policy that selects a block-size action and a low-level policy that generates the response under the selected block size, transforming block size from a predefined hyperparameter into a learnable action. During post-training, HiBlock explores diverse block-size actions across GRPO rollouts, while during inference, the learnt policy selects a block size for each input task before response generation. Experiments on 13 benchmarks show its effectiveness in dLLM cross-domain generalisation.",
+      "published_date": "2026-12-30T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47860",
+      "pdf_url": "https://arxiv.org/pdf/2612.47860",
+      "code_url": null,
+      "hf_url": "https://huggingface.co/papers/2612.47860",
+      "category": "llm",
+      "tags": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "upvotes": 4,
+      "hot_score": 40,
+      "structured_summary": null
+    }
+  ]
+}
